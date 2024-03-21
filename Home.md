@@ -5,11 +5,11 @@
 We start with,
 
 $$
-\begin{equation} % \label{eq:continuity} 
+\begin{equation} \tag{1} % \label{eq:continuity} 
 \nabla \cdot \vec{u} = 0
 \end{equation} $$ 
 
-$$ \begin{equation} % \label{eq:vort_def}
+$$ \begin{equation} \tag{2} % \label{eq:vort_def}
 \nabla \times \vec{u} =\vec{\omega}
 \end{equation} $$
 
@@ -25,13 +25,13 @@ $$ \begin{equation*}
 
 Using Equation \eqref{eq:continuity}, we have,
 
-$$\begin{equation} % \label{eq:vel_vort}
+$$\begin{equation} \tag{3} % \label{eq:vel_vort}
 \nabla ^2 \vec{u} = - \nabla \times \vec{\omega} 
 \end{equation}$$
 
 By solving this Poisson equation \eqref{eq:vel_vort}, we get the velocity field corresponding to a given vorticity field. Note that this is only a kinematic relationship and no time evolution is involved. The time evolution of vorticity in three dimensions is given by,
 
-$$ \begin{equation} % \label{eq:vort_3d}
+$$ \begin{equation} \tag{4} % \label{eq:vort_3d}
 \frac{D\vec{\omega}}{Dt}=(\vec{\omega}.\nabla)\vec{u}+\nu\nabla^2\vec{\omega}
 \end{equation}$$
 
@@ -41,7 +41,7 @@ If we want to see how a vortex sheet evolves in 3D, we need to solve Equation \e
 
 Some simplifications are possible in two dimensions. In this case, the dynamical equation \eqref{eq:vort_3d} becomes,
 
-$$ \begin{equation} % \label{eq:vort_2d}
+$$ \begin{equation} \tag{5} % \label{eq:vort_2d}
 \frac{D\omega_z}{Dt}=0
 \end{equation}$$
 
@@ -93,13 +93,13 @@ $$\begin{align*}
 \frac{\partial}{\partial t} \frac{\partial c}{\partial x_i}+\frac{\partial u_j}{\partial x_i}\frac{\partial c}{\partial x_j} +u_j \frac{\partial }{\partial x_j}\left(\frac{\partial c}{\partial x_i}\right)=&\kappa \frac{\partial^2 }{\partial x_j \partial x_j} \left(  \frac{\partial c}{\partial x_i} \right)
 \end{align*}$$
 
-$$\begin{equation} % \label{eq:scalar_grad}
+$$\begin{equation} \tag{6} % \label{eq:scalar_grad}
 \frac{\partial}{\partial t} \left(\frac{\partial c}{\partial x_i}\right) +u_j \frac{\partial }{\partial x_j}\left(\frac{\partial c}{\partial x_i}\right)= -\frac{\partial u_j}{\partial x_i}\frac{\partial c}{\partial x_j} +\kappa \frac{\partial^2 }{\partial x_j \partial x_j} \left(  \frac{\partial c}{\partial x_i} \right) 
 \end{equation}$$
 
 Or in vector notation,
 
-$$ \begin{equation} % \label{eq:scalar_grad1}
+$$ \begin{equation} \tag{7} % \label{eq:scalar_grad1}
 \frac{D}{Dt}\nabla c=-\nabla \vec{u} \cdot \nabla c + \kappa \nabla^2 (\nabla c)
 \end{equation}$$
 
@@ -118,13 +118,13 @@ $$ \begin{equation}
 \end{equation}$$
 
 
-$$\begin{equation} % \label{eq:temp1}
+$$\begin{equation} \tag{8} % \label{eq:temp1}
 \vec{\omega} \cdot \frac{D}{Dt}\nabla c=- \vec{\omega} \cdot (\nabla \vec{u} \cdot \nabla c) + \kappa \vec{\omega} \cdot \nabla^2 (\nabla c)
 \end{equation}$$
 
 Now, we take the vorticity equation in the form,
 
-$$ \begin{equation} % \label{eq:vort_3d_tensor}
+$$ \begin{equation} \tag{9} % \label{eq:vort_3d_tensor}
 \frac{\partial \omega_i}{\partial t}+u_j \frac{\partial \omega_i}{\partial x_j} = \omega_j \frac{\partial u_i}{\partial x_j} + \nu \frac{\partial ^2 \omega_i}{\partial x_j \partial x_j}
 \end{equation}$$
 
@@ -134,13 +134,13 @@ $$ \begin{equation}
 \frac{\partial c}{\partial x_i} \frac{\partial \omega_i}{\partial t}+\frac{\partial c}{\partial x_i} u_j \frac{\partial \omega_i}{\partial x_j} = \frac{\partial c}{\partial x_i} \omega_j \frac{\partial u_i}{\partial x_j} + \nu \frac{\partial c}{\partial x_i} \frac{\partial^2 \omega_i }{\partial x_j \partial x_j}
 \end{equation}$$
 
-$$ \begin{equation} % \label{eq:temp2}
+$$ \begin{equation} \tag{10} % \label{eq:temp2}
 \nabla c \cdot \frac{D \vec{\omega}}{Dt}= \left(\vec{\omega}.\nabla \vec{u}\right)\cdot \nabla c + \nu \nabla c \cdot \nabla ^2\vec{\omega}
 \end{equation}$$
 
 Adding Equation \eqref{eq:temp1} \& Equation \eqref{eq:temp2}, after neglecting the effects of viscosity and molecular diffusion of the passive scalar, we have,
 
-$$ \begin{equation} %\label{eq:scalar_vort}
+$$ \begin{equation} \tag{11} %\label{eq:scalar_vort}
 \frac{D}{Dt}(\vec{\omega} \cdot \nabla c) = 0
 \end{equation}$$
 
