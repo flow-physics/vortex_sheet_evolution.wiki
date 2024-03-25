@@ -65,7 +65,8 @@ $$\begin{align*}
 Multiplying and dividing by the complex conjugate of the denominator, we get,
 
 $$\begin{align*}
-&= -\frac{i\Gamma}{2\lambda} \frac{\cos(\pi(x_1-x_0)/\lambda)\cosh(\pi(y_1-y_0)/\lambda)-i\sin(\pi(x_1-x_0)/\lambda)\sinh(\pi(y_1-y_0)/\lambda)}{\sin^2(\pi(x_1-x_0)/\lambda)\cosh^2(\pi(y_1-y_0)/\lambda)+\cos^2(\pi(x_1-x_0)/\lambda)\sinh^2(\pi(y_1-y_0)/\lambda)}\\&\times {\sin(\pi(x_1-x_0)/\lambda)\cosh(\pi(y_1-y_0)/\lambda)-i\cos(\pi(x_1-x_0)/\lambda)\sinh(\pi(y_1-y_0)/\lambda)}
+= -\frac{i\Gamma}{2\lambda} \frac{\cos(\pi(x_1-x_0)/\lambda)\cosh(\pi(y_1-y_0)/\lambda)-i\sin(\pi(x_1-x_0)/\lambda)\sinh(\pi(y_1-y_0)/\lambda)}{\sin^2(\pi(x_1-x_0)/\lambda)\cosh^2(\pi(y_1-y_0)/\lambda)+\cos^2(\pi(x_1-x_0)/\lambda)\sinh^2(\pi(y_1-y_0)/\lambda)} \\
+\times {\sin(\pi(x_1-x_0)/\lambda)\cosh(\pi(y_1-y_0)/\lambda)-i\cos(\pi(x_1-x_0)/\lambda)\sinh(\pi(y_1-y_0)/\lambda)}
 \end{align*}$$
 
 Using the shorthand notation $C(x)=\cos(\pi(x_1-x_0)/\lambda),Ch(x)=\cosh(\pi(x_1-x_0)/\lambda),S(x)=\sin(\pi(x_1-x_0)/\lambda),Sh(x)=\sinh(\pi(x_1-x_0)/\lambda)$, (and similarly for $y$), we have,
@@ -75,7 +76,7 @@ $$\begin{align*}
 &= \frac{\Gamma}{2\lambda} \frac{i(S(x)C(x)Sh^2(y)-S(x)C(x)Ch^2(x))-(S^2(x)Ch(y)Sh(y)+C^2(x)Ch(y)Sh(y))}{S^2(x)Ch^2(y)+C^2(x)Sh^2(y)} 
 \end{align*}$$
 
-Using the identities $\cos^2 x+\sin^2 x=1,\cosh^2 x-\sinh^2 x=1 $ we have,
+Using the identities $$ \cos^2 x+\sin^2 x=1,\cosh^2 x-\sinh^2 x=1 $$ we have,
 
 $$\begin{align*}
 &= \frac{\Gamma}{2\lambda} \frac{-i\sin(\pi(x_1-x_0)/\lambda)\cos(\pi(x_1-x_0)/\lambda)-\sinh(\pi(y_1-y_0)/\lambda)\cosh(\pi(y_1-y_0)/\lambda)}{\cosh^2(\pi(y_1-y_0)/\lambda)-\cos^2(\pi(x_1-x_0)/\lambda)}
